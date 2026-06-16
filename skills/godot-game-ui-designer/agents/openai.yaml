@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Game UI Designer"
+  short_description: "Design premium Godot game UI"
+  default_prompt: "Redesign this Godot game's HUD and menus so they are polished, readable, responsive, and genre-specific. First load the UI patterns reference, report the reference ledger, and include UI state, text-fit, safe-area, and touch-target evidence."
