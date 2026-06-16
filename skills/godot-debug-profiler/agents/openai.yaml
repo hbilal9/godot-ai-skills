@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Debug Profiler"
+  short_description: "Debug and profile Godot games"
+  default_prompt: "Find and fix this Godot render/runtime/performance issue with viewport evidence and before/after metrics. First load the debug/profile checklists reference, report the reference ledger, and include checklist items used plus baseline/post evidence."
