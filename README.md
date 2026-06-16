@@ -4,7 +4,7 @@ Self-contained Codex and Claude Code skills for building playable, polished **Go
 
 The package includes the runtime materials agents need: `SKILL.md` files, references, checklists, prompt templates, helper scripts, and a Godot 4.6 GDScript project scaffold bundled inside the relevant skill folders.
 
-Skill pack by [HBilal Khan](https://x.com/hbilal_yusafzai).
+Skill pack by [HBilal Khan](https://x.com/hbilal_yusafzai). Inspired by [threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) by Majid Manzarpour.
 
 ## Requirements
 
