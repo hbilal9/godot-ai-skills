@@ -17,13 +17,13 @@ Skill pack by [HBilal Khan](https://x.com/hbilal_yusafzai). Inspired by [threejs
 Install all skills for Codex:
 
 ```bash
-npx skills add hbilal9/godot-game-skills --skill '*' -a codex -g -y
+npx skills add hbilal9/godot-ai-skills --skill '*' -a codex -g -y
 ```
 
 Install all skills for Claude Code:
 
 ```bash
-npx skills add hbilal9/godot-game-skills --skill '*' -a claude -g -y
+npx skills add hbilal9/godot-ai-skills --skill '*' -a claude -g -y
 ```
 
 If your installed `skills` CLI does not support the Claude Code target, install from a cloned checkout with `./install.sh --claude`.

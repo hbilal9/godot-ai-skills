@@ -114,7 +114,7 @@ copy_skill() {
 install_skills() {
   local target="$1"
   local label="$2"
-  local manifest="$target/.godot-game-skills-managed"
+  local manifest="$target/.godot-ai-skills-managed"
   local source_names=" "
 
   mkdir -p "$target"

@@ -1,14 +1,15 @@
 {
-  "name": "godot-game-skills",
-  "version": "0.1.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "check:scripts": "bash -n install.sh scripts/validate-skills.sh skills/godot-game-director/scripts/probe_asset_credentials.sh && python3 scripts/check-python-syntax.py scripts/check-python-syntax.py skills/godot-gameplay-systems/scripts/create_godot_game.py skills/godot-qa-release/scripts/inspect_godot_viewport.py skills/godot-3d-generator/scripts/godot_3d_asset.py skills/godot-image-generator/scripts/generate_image.py skills/godot-audio-generator/scripts/godot_audio_asset.py skills/godot-game-director/scripts/audit_reference_report.py",
-    "check:project": "godot --headless --path skills/godot-gameplay-systems/assets/godot-game --import",
-    "validate:skills": "scripts/validate-skills.sh skills",
-    "install:codex": "./install.sh --codex",
-    "install:claude": "./install.sh --claude",
-    "install:all": "./install.sh --all"
-  }
+	"name": "godot-ai-skills",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"author": "HBilal Khan",
+	"scripts": {
+		"check:scripts": "bash -n install.sh scripts/validate-skills.sh skills/godot-game-director/scripts/probe_asset_credentials.sh && python3 scripts/check-python-syntax.py scripts/check-python-syntax.py skills/godot-gameplay-systems/scripts/create_godot_game.py skills/godot-qa-release/scripts/inspect_godot_viewport.py skills/godot-3d-generator/scripts/godot_3d_asset.py skills/godot-image-generator/scripts/generate_image.py skills/godot-audio-generator/scripts/godot_audio_asset.py skills/godot-game-director/scripts/audit_reference_report.py",
+		"check:project": "godot --headless --path skills/godot-gameplay-systems/assets/godot-game --import",
+		"validate:skills": "scripts/validate-skills.sh skills",
+		"install:codex": "./install.sh --codex",
+		"install:claude": "./install.sh --claude",
+		"install:all": "./install.sh --all"
+	}
 }
