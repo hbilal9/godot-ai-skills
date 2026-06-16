@@ -1,0 +1,34 @@
+# Godot editor + import cache (safe to regenerate)
+.godot/
+**/.godot/
+
+# Exported builds and QA artifacts
+build/
+**/build/
+export/
+**/export/
+artifacts/
+**/artifacts/
+
+# Repo-local generated examples
+/examples/
+
+# Local release notes/checklists
+/RELEASE.md
+/release.md
+/release-notes.md
+
+# Local secrets and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# OS/editor files
+.DS_Store
+**/.DS_Store
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
