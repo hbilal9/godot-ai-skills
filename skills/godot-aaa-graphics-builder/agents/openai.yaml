@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot AAA Graphics Builder"
+  short_description: "Upgrade Godot graphics quality"
+  default_prompt: "Upgrade this Godot game's visuals with production graphics architecture, authored models, materials, VFX, render polish (WorldEnvironment), scorecard gates, and diagnostics. First load the required graphics references. For premium asset categories, run the credential probe, load godot-3d-generator and/or godot-image-generator before deciding procedural assets are enough, and produce real task IDs/output paths or blocker evidence. Report the reference ledger, external asset sourcing ledger, filled visual scorecard, and do not claim premium quality while any required reference, asset decision, evidence item, or scorecard category is missing."

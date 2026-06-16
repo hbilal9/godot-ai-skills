@@ -1,0 +1,23 @@
+# AAA Godot Game Quality Gate
+
+- The game is immediately playable and not presented as a landing/menu shell.
+- The core loop has objective, scoring/progress, fail/retry, pacing, and feedback.
+- Screenshots do not read as a collection of default primitive meshes, debug HUDs, or generic placeholder panels.
+- Unadorned `BoxMesh`/cones/`SphereMesh`/flat `PlaneMesh` and stretched buildings are not the dominant art language unless explicitly intentional.
+- UI is genre-specific, compact, readable during motion, responsive, and includes needed modal states (`Control` under a `CanvasLayer`).
+- Player, threats, rewards, and objectives have distinct silhouettes and material/feedback language.
+- Player/hero asset has primary silhouette, secondary structure, tertiary detail, material contrast, and state feedback.
+- Obstacle/enemy set includes at least three authored variants with unique telegraphs.
+- Reward/interactable set includes at least two authored variants with collection/interaction feedback.
+- World kit includes reusable modules (`MeshInstance3D`/`MultiMeshInstance3D`/`PackedScene`) and does not rely on one repeated skyline/block/road primitive.
+- The scene has foreground, midground, and background depth instead of one flat play lane.
+- Lighting, shadows, fog, GI, and post-processing clarify depth and mood without hiding gameplay.
+- Procedural models use authored factories, shared materials, reusable prop kits, and collision proxies.
+- Movement, camera, speed, impact, and restart loop feel tuned through play, not just configured.
+- Audio/visual feedback exists for core actions and state transitions.
+- Mobile viewport preserves framing, safe areas, touch targets, and text fit.
+- Performance singleton diagnostics are reviewed when visual fidelity changes.
+- Visual scorecard passes: every category at least 2 and average at least 2.3.
+- Export, project run, stdout/stderr SCRIPT ERROR/ERROR check, screenshots, nonblank viewport pixels, interaction, and responsive checks all pass.
+- A screenshot critique identifies no unresolved high-impact placeholder-quality blockers.
+- If any premium surface was intentionally deferred, the final report says which one and why.
