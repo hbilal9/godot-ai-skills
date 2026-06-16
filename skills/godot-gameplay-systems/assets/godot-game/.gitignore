@@ -1,0 +1,10 @@
+# Godot 4 editor + import cache (safe to regenerate)
+.godot/
+
+# Exported builds and QA artifacts
+/build/
+/export/
+/artifacts/
+
+# OS/editor files
+.DS_Store

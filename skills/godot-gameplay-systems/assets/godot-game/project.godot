@@ -1,0 +1,36 @@
+; Engine configuration file for the packaged Godot game scaffold.
+; Generated and maintained as a known-shape starter the godot-* skills build on.
+; https://docs.godotengine.org/en/stable/tutorials/editor/project_settings.html
+
+config_version=5
+
+[application]
+
+config/name="Godot Game"
+config/description="Packaged collect-the-relays scaffold for the Godot game skills."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Diagnostics="*res://scripts/autoload/diagnostics.gd"
+QaCapture="*res://tools/qa_capture.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="disabled"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.082, 0.09, 0.075, 1)
+
+[physics]
+
+common/physics_ticks_per_second=60

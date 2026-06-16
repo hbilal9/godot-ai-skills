@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Gameplay Systems"
+  short_description: "Build playable Godot systems"
+  default_prompt: "Create or improve this Godot game's playable loop, architecture, mechanics, controls, camera, and feel with viewport verification. First load the gameplay workflows reference, report the reference ledger, and include the gameplay checklist outcome."
